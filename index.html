@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yelarys Yertaiuly</title>
+  <meta name="description" content="Yelarys Yertaiuly — personal website.">
+  <style>
+    :root { --fg: #111; --muted: #777; --line: #eee; }
+    * { box-sizing: border-box; }
+    html { background: #fff; color: var(--fg); }
+    body {
+      margin: 0 auto; max-width: 600px; padding: 96px 24px 64px;
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; letter-spacing: -0.01em; }
+    h2 { font-size: 13px; font-weight: 500; color: var(--muted); margin: 56px 0 16px; text-transform: lowercase; }
+    p { margin: 0 0 12px; }
+    a { color: inherit; text-decoration: underline; text-decoration-color: #ccc; text-underline-offset: 3px; }
+    a:hover { text-decoration-color: var(--fg); }
+    .muted { color: var(--muted); }
+    .links { display: flex; gap: 20px; margin-top: 40px; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: 10px 0; border-top: 1px solid var(--line); display: flex; gap: 16px; justify-content: space-between; }
+    li:last-child { border-bottom: 1px solid var(--line); }
+    li span { color: var(--muted); text-align: right; }
+    footer { margin-top: 72px; font-size: 13px; color: var(--muted); }
+    @media (max-width: 520px) {
+      body { padding-top: 56px; }
+      li { flex-direction: column; gap: 0; }
+      li span { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Yelarys Yertaiuly</h1>
+  </header>
+
+  <h2>about</h2>
+  <p>
+    I work on AI safety and machine learning: reward hacking in RL, chain-of-thought monitoring,
+    and neural world models.
+  </p>
+  <p>
+    I started coding at 13, won national and international programming competitions in high school,
+    and reached the ICPC semifinals in my first year of university. I've taught C++ to more than 100 people.
+  </p>
+
+  <h2>projects</h2>
+  <ul>
+    <li><a href="https://github.com/Yelar/noclip">noclip</a><span>playable Backrooms world model ·<a href="https://huggingface.co/yelarys/noclip">200+ HF downloads</a></span></li>
+    <li><a href="https://chromewebstore.google.com/detail/hintcode/poeobaidnelniacfelicejkoaeplbnkk">hintcode</a><span>Chrome extension with hints for LeetCode problems</span></li>
+    <li><a href="https://github.com/Yelar/rh-interventions">rh-interventions</a><span>reward hacking in RL and CAFT interventions</span></li>
+    <li><a href="https://github.com/Yelar/agent-ml-engineer">agent-ml-engineer</a><span>Metorial YC hackathon finalist</span></li>
+  </ul>
+
+  <div class="links">
+    <a href="https://github.com/Yelar">github</a>
+    <a href="https://x.com/yelaryss">x</a>
+    <a href="https://www.linkedin.com/in/yelarys-yertaiuly-b696b7215/">linkedin</a>
+    <!-- add more, e.g. <a href="mailto:you@example.com">email</a> or <a href="cv.pdf">cv</a> -->
+  </div>
+
+  <footer>© 2026</footer>
+
+</body>
+</html>
